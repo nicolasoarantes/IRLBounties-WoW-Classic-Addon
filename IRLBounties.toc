@@ -1,0 +1,8 @@
+## Interface: 11403
+## Title: IRL Bounties
+## Notes: RPG-Fitness integration for NicoalaTV. Tracks debt between Azeroth and IRL.
+## Author: WeBruxo
+## Version: 8.0
+## SavedVariablesPerCharacter: IRLBountiesDB
+
+IRLBounties.lua
